@@ -1,20 +1,20 @@
 {
-  "name": "nomic",
-  "package": "nomic",
-  "version": "1.0.0",
-  "title": "مكتبة nomic — مكتبة nomic للغة APL للغة APL",
-  "description": "مكتبة nomic للغة APL. كلمات عربية للغة APL تلف حزمة nomic.",
-  "entry": "nomic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nomic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nomic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nomic"
+ "name": "nomic",
+ "package": "nomic",
+ "version": "1.0.0",
+ "title": "مكتبة nomic للغة APL",
+ "description": "مكتبة nomic للغة APL. كلمات عربية للغة APL تلف حزمة nomic.",
+ "entry": "nomic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nomic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nomic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nomic"
 }
