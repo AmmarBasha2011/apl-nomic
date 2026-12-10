@@ -3,7 +3,7 @@
  "package": "nomic",
  "version": "1.0.0",
  "title": "مكتبة nomic للغة APL",
- "description": "مكتبة nomic للغة APL. كلمات عربية للغة APL تلف حزمة nomic.",
+ "description": "تضمينات النصوص والخرائط الدلالية عبر Nomic بأسماء عربية: رفع البيانات وتخطيطها.",
  "entry": "nomic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
